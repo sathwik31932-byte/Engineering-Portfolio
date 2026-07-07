@@ -1,0 +1,5 @@
+/COM,ANSYS RELEASE 2025 R2           BUILD 25.2      UP20250519       16:06:18
+
+ *** WARNING ***                         CP =       0.828   TIME= 16:06:19
+ Parameters with a "undefined" value of 7.888609052E-31 were             
+  not written to file spectrum_reaction_parms.txt.                       

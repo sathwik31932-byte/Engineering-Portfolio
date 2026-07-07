@@ -1,0 +1,44 @@
+# encoding: utf-8
+# 2025 R2
+SetScriptVersion(Version="25.2.170")
+template1 = GetTemplate(
+    TemplateName="Static Structural",
+    Solver="ANSYS")
+system1 = template1.CreateSystem()
+geometry1 = system1.GetContainer(ComponentName="Geometry")
+geometry1.SetFile(FilePath="C:/Users/sathw/Downloads/SOLIDWORKS/cantiliverdbeam.SLDPRT")
+modelComponent1 = system1.GetComponent(Name="Model")
+modelComponent1.Refresh()
+model1 = system1.GetContainer(ComponentName="Model")
+model1.Edit()
+system1.Delete()
+model1.Exit()
+template2 = GetTemplate(
+    TemplateName="Modal",
+    Solver="ANSYS")
+system2 = template2.CreateSystem()
+geometry2 = system2.GetContainer(ComponentName="Geometry")
+geometry2.SetFile(FilePath="C:/Users/sathw/Downloads/SOLIDWORKS/cantiliverdbeam.SLDPRT")
+modelComponent2 = system2.GetComponent(Name="Model")
+modelComponent2.Refresh()
+model2 = system2.GetContainer(ComponentName="Model")
+model2.Edit()
+template3 = GetTemplate(
+    TemplateName="Random Vibration",
+    Solver="ANSYS")
+engineeringDataComponent1 = system2.GetComponent(Name="Engineering Data")
+geometryComponent1 = system2.GetComponent(Name="Geometry")
+system3 = template3.CreateSystem(
+    ComponentsToShare=[engineeringDataComponent1, geometryComponent1, modelComponent2],
+    Position="Right",
+    RelativeTo=system2)
+solutionComponent1 = system2.GetComponent(Name="Solution")
+setupComponent1 = system3.GetComponent(Name="Setup")
+solutionComponent1.TransferData(TargetComponent=setupComponent1)
+modelComponent2.Refresh()
+setupComponent1.Refresh()
+setup1 = system3.GetContainer(ComponentName="Setup")
+setup1.Edit()
+model2.Exit()
+Refresh()
+Save(Overwrite=True)

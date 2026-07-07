@@ -1,0 +1,134 @@
+/batch
+/config,noeldb,1     ! force off writing results to database
+*get,_wallstrt,active,,time,wall
+! ANSYS input file written by Workbench version 2025 R2
+/com,*********** Resuming The ANSYS db File from Modal Solution ***********
+resume,'C:\Users\sathw\AppData\Local\Temp\WB_sathw_16676_2\wbnew_files\dp0\SYS\MECH\file',db
+/title,wbnew--Random Vibration (B5)
+! ****** Begin Custom Load Command Snippet ******
+/COM, ACT Extensions:
+/COM,     Cosmon AI, 2.0
+/COM,     79d0095b-e138-4841-a13a-de12238c83f5, wbex
+/COM,/COM,     LSDYNA, 2025.2
+/COM,     5f463412-bd3e-484b-87e7-cbc0a665e474, wbex
+/COM,/COM,     ANSYSMotion, 2025.2
+/COM,     20180725-3f81-49eb-9f31-41364844c769, wbex
+/COM,
+! ****** End   Custom Load Command Snippet ******
+fini
+/solu
+*DIM,_wb_ProjectScratch_dir_PSD,string,248
+_wb_ProjectScratch_dir_PSD(1) = 'C:\Users\sathw\AppData\Local\Temp\WB_sathw_16676_2\_ProjectScratch\ScrA117\'
+*DIM,_wb_SolverFiles_dir_PSD,string,248
+_wb_SolverFiles_dir_PSD(1) = 'C:\Users\sathw\AppData\Local\Temp\WB_sathw_16676_2\wbnew_files\dp0\SYS-1\MECH\'
+*DIM,_wb_userfiles_dir_PSD,string,248
+_wb_userfiles_dir_PSD(1) = 'C:\Users\sathw\AppData\Local\Temp\WB_sathw_16676_2\wbnew_files\user_files\'
+/gst,on,on
+fini
+*get,_numnode,node,0,count
+*get,_numelem,elem,0,count
+*get, _MAXELEMNUM, elem, 0, NUM, MAX
+*get, _MAXNODENUM, node, 0, NUM, MAX
+*get, _MAXELEMTYPE, etyp, 0, NUM, MAX
+*get, _MAXREALCONST, rcon, 0, NUM, MAX
+/go
+/wb,load,end               !  done creating loads
+/com,--- Number of total nodes = %_numnode%
+/com,--- Number of contact elements = 0
+/com,--- Number of spring elements = 0
+/com,--- Number of bearing elements = 0
+/com,--- Number of solid elements = 720
+/com,--- Number of condensed parts = 0
+/com,--- Number of total elements = %_numelem%
+*get,_wallbsol,active,,time,wall
+/solu
+antype,spectr
+spopt,psd,,yes
+modd,on,'C:\Users\sathw\AppData\Local\Temp\WB_sathw_16676_2\wbnew_files\dp0\SYS\MECH\',file
+dmprat,1.e-002      ! Constant Damping Ratio
+psdcom,0.00
+psdres,disp,rel
+psdres,velo,abs
+psdres,acel,abs
+CMBLOCK,USERSELFSU,NODE,       49
+(8i10)
+         1       -34      1395     -1397      1399     -1402      1404      1405
+      1407      1408      1410      1411      1413      1414      1416      1417
+      1419      1420      1422     -1424      1426      1427      1429      1431
+      1433      1435      1436      1438      1439      1441      1443      1445
+      1447      1449      1451      1453      1455      1457      1459      1461
+      1462      1464      1465      1467      1469      1471      1473      1475
+      1477
+cmsel,s,USERSELFSU
+nsel,r,d,uy,0
+d,all,uy,1
+nsel,all
+cmsel,all
+PSDUNIT,1,ACEL
+PSDFRQ,1,,50.,10000.
+PSDVAL,1,5.5e-002,5.5e-002
+pfact,1,base
+nsel,s,d,uy,1
+d,all,uy,0
+nsel,all
+outpr,nsol,all
+! *********** WB SOLVE COMMAND ***********
+! check interactive state
+*get,ANSINTER_,active,,int
+*if,ANSINTER_,ne,0,then
+/eof
+*endif
+solve
+/com *************** Write FE CONNECTORS ********* 
+CEWRITE,file,ce,,INTE
+fini
+/post1
+/nopr
+*dim,_compnames,string,128,1
+*dim,_centroids,array,1,3
+_compnames(1,1) = '_CM31_FIXEDSU'
+_centroids(1,1) = -1.802197705e-19
+_centroids(1,2) = 2.883516328e-18
+_centroids(1,3) = 1
+set,3,1
+*do,iIndex,1,1
+	allsel,all
+	cmsel,s,_compnames(1,iIndex)
+	spoint,,_centroids(iIndex,1), _centroids(iIndex,2),_centroids(iIndex,3)
+	fsum
+	*get,reaction_%iIndex%_1,fsum,0,item,fx
+	*get,reaction_%iIndex%_2,fsum,0,item,fy
+	*get,reaction_%iIndex%_3,fsum,0,item,fz
+	*get,reaction_%iIndex%_4,fsum,0,item,mx
+	*get,reaction_%iIndex%_5,fsum,0,item,my
+	*get,reaction_%iIndex%_6,fsum,0,item,mz
+*enddo
+spoint,,0.,0.,0.
+allsel,all
+/gopr
+parsav,,spectrum_reaction_parms,txt		! save spectrum reactions to a file
+fini
+*get,_wallasol,active,,time,wall
+/post1
+xmlo,ENCODING,ISO-8859-1
+xmlo,parm
+/xml,parm,xml
+fini
+/gopr
+*get,_walldone,active,,time,wall
+_preptime=(_wallbsol-_wallstrt)*3600
+_solvtime=(_wallasol-_wallbsol)*3600
+_posttime=(_walldone-_wallasol)*3600
+_totaltim=(_walldone-_wallstrt)*3600
+*get,_dlbratio,active,0,solu,dlbr
+*get,_combtime,active,0,solu,comb
+*get,_ssmode,active,0,solu,ssmm
+*get,_ndofs,active,0,solu,ndof
+/fclean				!clean distributed files
+/com,--- Total number of nodes = %_numnode%
+/com,--- Total number of elements = %_numelem%
+/com,--- Element load balance ratio = %_dlbratio%
+/com,--- Time to combine distributed files = %_combtime%
+/com,--- Sparse memory mode = %_ssmode%
+/com,--- Number of DOF = %_ndofs%
+/wb,file,end               ! done with WB generated input

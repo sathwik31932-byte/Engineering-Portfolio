@@ -1,0 +1,1322 @@
+
+ Ansys Mechanical Enterprise Academic Student      
+
+
+ *------------------------------------------------------------------*
+ |                                                                  |
+ |   W E L C O M E   T O   T H E   A N S Y S (R)  P R O G R A M     |
+ |                                                                  |
+ *------------------------------------------------------------------*
+
+
+
+
+ ***************************************************************
+ *         ANSYS MAPDL 2025 R2          LEGAL NOTICES          *
+ ***************************************************************
+ *                                                             *
+ * Copyright 1971-2025 Ansys, Inc.  All rights reserved.       *
+ * Unauthorized use, distribution or duplication is            *
+ * prohibited.                                                 *
+ *                                                             *
+ * Ansys is a registered trademark of Ansys, Inc. or its       *
+ * subsidiaries in the United States or other countries.       *
+ * See the Ansys, Inc. online documentation or the Ansys, Inc. *
+ * documentation CD or online help for the complete Legal      *
+ * Notice.                                                     *
+ *                                                             *
+ ***************************************************************
+ *                                                             *
+ * THIS ANSYS SOFTWARE PRODUCT AND PROGRAM DOCUMENTATION       *
+ * INCLUDE TRADE SECRETS AND CONFIDENTIAL AND PROPRIETARY      *
+ * PRODUCTS OF ANSYS, INC., ITS SUBSIDIARIES, OR LICENSORS.    *
+ * The software products and documentation are furnished by    *
+ * Ansys, Inc. or its subsidiaries under a software license    *
+ * agreement that contains provisions concerning               *
+ * non-disclosure, copying, length and nature of use,          *
+ * compliance with exporting laws, warranties, disclaimers,    *
+ * limitations of liability, and remedies, and other           *
+ * provisions.  The software products and documentation may be *
+ * used, disclosed, transferred, or copied only in accordance  *
+ * with the terms and conditions of that software license      *
+ * agreement.                                                  *
+ *                                                             *
+ * Ansys, Inc. is a UL registered                              *
+ * ISO 9001:2015 company.                                      *
+ *                                                             *
+ ***************************************************************
+ *                                                             *
+ * This product is subject to U.S. laws governing export and   *
+ * re-export.                                                  *
+ *                                                             *
+ * For U.S. Government users, except as specifically granted   *
+ * by the Ansys, Inc. software license agreement, the use,     *
+ * duplication, or disclosure by the United States Government  *
+ * is subject to restrictions stated in the Ansys, Inc.        *
+ * software license agreement and FAR 12.212 (for non-DOD      *
+ * licenses).                                                  *
+ *                                                             *
+ ***************************************************************
+
+ 2025 R2 
+     
+ Point Releases and Patches installed:   
+     
+ Discovery 2025 R2   
+ Core WB Files 2025 R2   
+ optiSLang 2025 R2   
+ CFX (includes CFD-Post) 2025 R2 
+ Chemkin 2025 R2 
+ EnSight 2025 R2 
+ FENSAP-ICE 2025 R2  
+ Fluent (includes CFD-Post) 2025 R2  
+ Polyflow (includes CFD-Post) 2025 R2
+ Forte (includes EnSight) 2025 R2
+ Rocky 2025 R2   
+ TurboGrid 2025 R2   
+ ACIS Geometry Interface 2025 R2 
+ AutoCAD Geometry Interface 2025 R2  
+ Catia, Version 4 Geometry Interface 2025 R2 
+ Catia, Version 5 Geometry Interface 2025 R2 
+ Catia, Version 6 Geometry Interface 2025 R2 
+ Creo Elements/Direct Modeling Geometry Interface 2025 R2
+ Creo Parametric Geometry Interface 2025 R2  
+ Inventor Geometry Interface 2025 R2 
+ JTOpen Geometry Interface 2025 R2   
+ NX Geometry Interface 2025 R2   
+ Parasolid Geometry Interface  2025 R2   
+ Solid Edge Geometry Interface 2025 R2   
+ SOLIDWORKS Geometry Interface 2025 R2   
+ Speos 2025 R2   
+ SpaceClaim 2025 R2  
+ Speos RPC 2025 R2   
+ Zemax OpticStudio 2025 R2   
+ Dynamic Reporting 2025 R2   
+ Aqwa 2025 R2
+ Autodyn 2025 R2 
+ Material Calibration App 2025 R2
+ Mechanical Products 2025 R2 
+ Motion 2025 R2  
+ Academic Student 2025 R2
+
+
+          *****  MAPDL COMMAND LINE ARGUMENTS  *****
+  BATCH MODE REQUESTED (-b)    = NOLIST
+  INPUT FILE COPY MODE (-c)    = COPY
+  DISTRIBUTED MEMORY PARALLEL REQUESTED
+       4 PARALLEL PROCESSES REQUESTED WITH SINGLE THREAD PER PROCESS
+    TOTAL OF     4 CORES REQUESTED
+  INPUT FILE NAME              = C:\Users\sathw\AppData\Local\Temp\WB_sathw_16676_2\_ProjectScratch\ScrA117\dummy.dat
+  OUTPUT FILE NAME             = C:\Users\sathw\AppData\Local\Temp\WB_sathw_16676_2\_ProjectScratch\ScrA117\solve.out
+  START-UP FILE MODE           = NOREAD
+  STOP FILE MODE               = NOREAD
+
+ RELEASE= 2025 R2              BUILD= 25.2      UP20250519   VERSION=WINDOWS x64 
+ CURRENT JOBNAME=file0  16:06:18  JUN 05, 2026 CP=      0.078
+
+
+ PARAMETER _DS_PROGRESS =     999.0000000    
+
+ /INPUT FILE= ds.dat  LINE=       0
+
+
+
+ *** NOTE ***                            CP =       0.266   TIME= 16:06:18
+ The /CONFIG,NOELDB command is not valid in a distributed memory         
+ parallel solution.  Command is ignored.                                 
+
+ *GET  _WALLSTRT  FROM  ACTI  ITEM=TIME WALL  VALUE=  16.1050000    
+ *********** Resuming The ANSYS db File from Modal Solution ***********
+
+ RESUME ANSYS DATA FROM FILE NAME=C:\Users\sathw\AppData\Local\Temp\WB_sathw_16676_2\wbnew_files\dp0\SYS\MECH\file.db                                                                                                                                                                                 
+
+ *** MAPDL GLOBAL STATUS *** 
+
+ TITLE = wbnew--Modal (A5)                                                     
+ ANALYSIS TYPE =  MODAL                
+         1 ELEM TYPES DEFINED    MAX ELEM TYPE NUMBER =             1
+       720 ELEMENTS DEFINED      MAX ELEMENT NUMBER =             720
+      4845 NODES DEFINED         MAX NODE NUMBER =               4845
+         1 MATERIALS DEFINED     MAX MATERIAL NUMBER =              1
+         0 REAL CONSTS DEFINED   MAX REAL CONST NUMBER =            0
+         0 SECTIONS DEFINED      MAX SECTION NUMBER =               0
+         0 COORD SYS DEFINED     MAX COORD SYS NUMBER =             0
+ 
+ ACTIVE COORDINATE SYSTEM             =          0  (CARTESIAN)
+ NUMBER OF DEFINED NODAL CONSTRAINTS  =        255
+ NUMBER OF DEFINED NODAL LOADS        =          0
+ NUMBER OF DEFINED COMPONENTS         =          3
+ NUMBER OF DEFINED ELEM SURFACE LOADS =          0
+ NUMBER OF DEFINED ELEM BODY LOADS    =          0
+ NUMBER OF DEFINED NODE BODY FORCES   =          0
+ CURRENT LOAD CASE =      0 OF      0
+ LOAD SET   =       1
+ SUBSTEP    =      20
+ TIME/FREQ  =    0.0000    
+
+ INITIAL JOBNAME = file
+ CURRENT JOBNAME = file
+
+ TITLE= 
+ wbnew--Random Vibration (B5)                                                  
+
+  ACT Extensions:
+      Cosmon AI, 2.0
+      79d0095b-e138-4841-a13a-de12238c83f5, wbex
+ /COM,     LSDYNA, 2025.2
+      5f463412-bd3e-484b-87e7-cbc0a665e474, wbex
+ /COM,     ANSYSMotion, 2025.2
+      20180725-3f81-49eb-9f31-41364844c769, wbex
+  
+
+ *****  MAPDL SOLUTION ROUTINE  *****
+
+ SET PARAMETER DIMENSIONS ON  _WB_PROJECTSCRATCH_DIR_PSD
+  TYPE=STRI  DIMENSIONS=      248        1        1
+
+ PARAMETER _WB_PROJECTSCRATCH_DIR_PSD(1) = C:\Users\sathw\AppData\Local\Temp\WB_sathw_16676_2\_ProjectScratch\ScrA117\
+
+ SET PARAMETER DIMENSIONS ON  _WB_SOLVERFILES_DIR_PSD
+  TYPE=STRI  DIMENSIONS=      248        1        1
+
+ PARAMETER _WB_SOLVERFILES_DIR_PSD(1) = C:\Users\sathw\AppData\Local\Temp\WB_sathw_16676_2\wbnew_files\dp0\SYS-1\MECH\
+
+ SET PARAMETER DIMENSIONS ON  _WB_USERFILES_DIR_PSD
+  TYPE=STRI  DIMENSIONS=      248        1        1
+
+ PARAMETER _WB_USERFILES_DIR_PSD(1) = C:\Users\sathw\AppData\Local\Temp\WB_sathw_16676_2\wbnew_files\user_files\
+
+ Graphical-Solution-Tracking set to ON
+ For /MENU,ON or /MENU,GRPH operations, GST ToFile option is ON  
+
+ FINISH SOLUTION PROCESSING
+
+
+ ***** ROUTINE COMPLETED *****  CP =         0.297
+
+
+
+ *GET  _NUMNODE  FROM  NODE  ITEM=COUN       VALUE=  4845.00000     
+
+ *GET  _NUMELEM  FROM  ELEM  ITEM=COUN           VALUE=  720.000000    
+
+ *GET  _MAXELEMNUM  FROM  ELEM  ITEM=NUM  MAX       VALUE=  720.000000    
+
+ *GET  _MAXNODENUM  FROM  NODE  ITEM=NUM  MAX   VALUE=  4845.00000     
+
+ *GET  _MAXELEMTYPE  FROM  ETYP  ITEM=NUM  MAX   VALUE=  1.00000000    
+
+ *GET  _MAXREALCONST  FROM  RCON  ITEM=NUM  MAX   VALUE= 0.788860905E-30
+ --- Number of total nodes = 4845
+ --- Number of contact elements = 0
+ --- Number of spring elements = 0
+ --- Number of bearing elements = 0
+ --- Number of solid elements = 720
+ --- Number of condensed parts = 0
+ --- Number of total elements = 720
+
+ *GET  _WALLBSOL  FROM  ACTI  ITEM=TIME WALL  VALUE=  16.1050000    
+
+ *****  MAPDL SOLUTION ROUTINE  *****
+
+
+ PERFORM A SPECTRUM ANALYSIS
+  THIS WILL BE A NEW ANALYSIS
+
+ *** NOTE ***                            CP =       0.312   TIME= 16:06:18
+ Some analysis options have been reset to their defaults.  Please verify 
+ current settings or respecify as required.                              
+
+
+ USE PSD RESPONSE SPECTRUM
+  USE ALL MODES FROM THE MODAL ANALYSIS
+  INCLUDE STRESS RESPONSES IN THE CALCULATIONS
+  PSD INTEGRATION WILL BE PERFORMED IN CLOSED FORM
+
+ USE REMOTE MODAL FILES
+    FILES DIRECTORY: C:\Users\sathw\AppData\Local\Temp\WB_sathw_16676_2\wbnew_files\dp0\SYS\MECH\
+    FILES NAME:      file
+
+ DAMPING RATIO =      0.0100
+
+ COMBINE MODES USING THE PSD METHOD
+  WHOSE SIGNIFICANCE LEVEL EXCEEDS THE THRESHOLD OF   0.0000    
+      ALL MODES FROM THE MODAL ANALYSIS ARE SELECTED FOR COMBINATION.
+
+ PSD RESULT QUANTITIES     DISP    VELO    ACEL
+                           REL      NO      NO 
+ MODAL RESPONSE PSD SAVED   NO      NO      NO 
+
+ PSD RESULT QUANTITIES     DISP    VELO    ACEL
+                           REL     ABS      NO 
+ MODAL RESPONSE PSD SAVED   NO      NO      NO 
+
+ PSD RESULT QUANTITIES     DISP    VELO    ACEL
+                           REL     ABS     ABS 
+ MODAL RESPONSE PSD SAVED   NO      NO      NO 
+ CMBLOCK read of NODE component USERSELFSU                                                                                                                                                                                                                                                        completed
+
+ SELECT      COMPONENT USERSELFSU                                                                                                                                                                                                                                                      
+
+ RESELECT     FOR ITEM=D    COMPONENT=UY    BETWEEN  0.0000     AND   0.0000    
+   KABS=  0.  TOLERANCE= 0.100000E-05
+
+         85  NODES (OF       4845  DEFINED) SELECTED BY  NSEL  COMMAND.
+
+ SPECIFIED CONSTRAINT UY   FOR SELECTED NODES            1 TO        4845 BY           1
+ REAL=  1.00000000       IMAG=  0.00000000    
+
+ ALL SELECT   FOR ITEM=NODE COMPONENT=    
+  IN RANGE         1 TO       4845 STEP          1
+
+       4845  NODES (OF       4845  DEFINED) SELECTED BY NSEL  COMMAND.
+
+ ALSO SELECT ALL COMPONENTS
+
+ PSD TYPE FOR TABLE NUMBER  1 IS ACEL
+
+ ROW NUMBER =  1  COLUMN NUMBER =  1
+   PSDFRQ =    50.000        10000.    
+
+ PSD VALUES (DIAGONAL) FOR TABLE  1
+   PSDVAL =   0.55000E-01   0.55000E-01
+
+ COMPUTE PARTICIPATION FACTORS FOR TABLE   1
+  FOR BASE EXCITATION
+
+ *****  MAPDL PFACT    COMMAND  *****
+
+ *** SELECTION OF ELEMENT TECHNOLOGIES FOR APPLICABLE ELEMENTS ***
+      --- GIVE SUGGESTIONS AND RESET THE KEY OPTIONS ---
+
+ ELEMENT TYPE         1 IS SOLID186. KEYOPT(2) IS ALREADY SET AS SUGGESTED AND NO
+ RESETTING IS NEEDED.
+
+
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2025 R2          25.2     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   16:06:19  JUN 05, 2026 CP=      0.344
+
+ wbnew--Random Vibration (B5)                                                  
+
+
+
+                       S O L U T I O N   O P T I O N S
+
+   PROBLEM DIMENSIONALITY. . . . . . . . . . . . .3-D                  
+   DEGREES OF FREEDOM. . . . . . UX   UY   UZ  
+   ANALYSIS TYPE . . . . . . . . . . . . . . . . .SPECTRUM             
+      SPECTRUM TYPE. . . . . . . . . . . . . . . .PSD           
+   OFFSET TEMPERATURE FROM ABSOLUTE ZERO . . . . .  273.15    
+   ELEMENT RESULTS CALCULATION . . . . . . . . . .ON 
+   GLOBALLY ASSEMBLED MATRIX . . . . . . . . . . .SYMMETRIC  
+
+ *** NOTE ***                            CP =       0.344   TIME= 16:06:19
+ The conditions for direct assembly have been met.  No .emat or .erot    
+ files will be produced.                                                 
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .     2
+   MODAL DAMPING RATIO . . . . . . . . . . . . . . 0.10000E-01
+   MODE COMBINATION TYPE . . . . . . . . . . . . . PSD
+   SIGNIFICANCE LEVEL FOR COMBINATIONS. . . . .  0.0000    
+         ALL MODES FROM THE MODAL ANALYSIS ARE SELECTED FOR COMBINATION.
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      RSOL        ALL               
+      NLOA        ALL       _CONSTRAINEDNODES
+
+
+ ANALYTICAL UNIT STATIC SHAPE
+
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2025 R2          25.2     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   16:06:19  JUN 05, 2026 CP=      0.578
+
+ wbnew--Random Vibration (B5)                                                  
+
+
+
+
+  ***** PARTICIPATION FACTORS FOR BASE EXCITATION NO.   1 *****    TABLE NO.  1
+
+  MODE   VALUE      MODE   VALUE      MODE   VALUE      MODE   VALUE     
+
+    1 -0.22959E-05    2  0.19035E-04    3  -4.8335        4 -0.89239E-04
+    5 -0.25978E-04    6 -0.13586E-05    7  0.75300E-03    8   2.8282    
+    9  0.18310E-02   10  0.34191E-03   11 -0.58530E-05   12  0.20832E-03
+   13 -0.14968E-03   14 -0.14009E-03   15 -0.27258E-03   16  0.37719E-03
+   17 -0.17526E-02   18 -0.10730E-02   19  -1.4664       20 -0.59950E-03
+
+ SELECT       FOR ITEM=D    COMPONENT=UY    BETWEEN  1.0000     AND   1.0000    
+   KABS=  0.  TOLERANCE= 0.500000E-02
+
+         85  NODES (OF       4845  DEFINED) SELECTED BY  NSEL  COMMAND.
+
+ SPECIFIED CONSTRAINT UY   FOR SELECTED NODES            1 TO        4845 BY           1
+ REAL=  0.00000000       IMAG=  0.00000000    
+
+ ALL SELECT   FOR ITEM=NODE COMPONENT=    
+  IN RANGE         1 TO       4845 STEP          1
+
+       4845  NODES (OF       4845  DEFINED) SELECTED BY NSEL  COMMAND.
+
+ PRINT NSOL ITEMS WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ *GET  ANSINTER_  FROM  ACTI  ITEM=INT        VALUE=  0.00000000    
+
+ *IF  ANSINTER_  ( =   0.00000     )  NE  
+      0  ( =   0.00000     )  THEN    
+
+ *ENDIF
+
+ *****  MAPDL SOLVE    COMMAND  *****
+                                                                         
+ Time at start of random vibration closed-form solution CP= 0.640625.    
+
+
+ FREQUENCIES USED FOR RANDOM VIBRATION SOLUTION
+
+  MODE   FREQUENCY
+
+     1    64.9418    
+     2    114.519    
+     3    204.362    
+     4    381.525    
+     5    489.238    
+     6    594.778    
+     7    787.070    
+     8    887.205    
+     9    912.542    
+    10    1182.78    
+    11    1194.45    
+    12    1258.26    
+    13    1264.45    
+    14    1354.17    
+    15    1411.07    
+    16    1541.60    
+    17    1680.29    
+    18    1850.77    
+    19    1869.46    
+    20    2035.16    
+
+ PERFORM INTEGRATION FOR DISPLACEMENT-TYPE QUANTITIES
+
+ PERFORM INTEGRATION FOR VELOCITY-TYPE QUANTITIES
+
+ PERFORM INTEGRATION FOR ACCELERATION-TYPE QUANTITIES
+                                                                         
+ Modal covariance matrix computed CP= 0.671875.                          
+                                                                         
+ Quasi-static modal covariance matrix computed CP= 0.671875.             
+                                                                         
+ Covariant-modal covariance matrix computed CP= 0.671875.                
+                                                                         
+ Psd file file0.psd created.  CP= 0.671875.                              
+                                                                         
+ Time at start of random vibration mode combinations CP= 0.6875.         
+
+  BASE EXCITATION PROBLEM
+
+
+ ***** SUMMARY OF TERMS INCLUDED IN MODE COMBINATIONS *****
+            (MODAL COVARIANCE MATRIX TERMS ONLY)
+
+             *** DISPLACEMENT-TYPE QUANTITY ***
+
+           MAXIMUM TERM = 0.75622E-08
+
+             MODE  MODE   COVARIANCE    COVARIANCE
+               I     J       TERM         RATIO
+
+               1       1    0.52352E-19   0.69229E-11
+               2       1    0.17945E-20   0.23730E-12
+               2       2    0.66437E-18   0.87854E-10
+               3       1   -0.14635E-15   0.19353E-07
+               3       2    0.24551E-15   0.32466E-07
+               3       3    0.75622E-08    1.0000    
+               4       1   -0.77548E-21   0.10255E-12
+               4       2    0.15869E-20   0.20984E-12
+               4       3   -0.76585E-16   0.10127E-07
+               4       4    0.39677E-18   0.52468E-10
+               5       1   -0.13736E-21   0.18165E-13
+               5       2    0.28613E-21   0.37837E-13
+               5       3   -0.17761E-16   0.23486E-08
+               5       4    0.38701E-21   0.51178E-13
+               5       5    0.15952E-19   0.21094E-11
+               6       1   -0.48634E-23   0.64312E-15
+               6       2    0.10219E-22   0.13514E-14
+               6       3   -0.68301E-18   0.90319E-10
+               6       4    0.18529E-23   0.24503E-15
+               6       5    0.56740E-23   0.75032E-15
+               6       6    0.24289E-22   0.32119E-14
+               7       1    0.15405E-20   0.20371E-12
+               7       2   -0.32639E-20   0.43161E-12
+               7       3    0.22978E-15   0.30386E-07
+               7       4    0.55042E-21   0.72786E-13
+               7       5   -0.14830E-21   0.19611E-13
+               7       6   -0.35892E-22   0.47462E-14
+               7       7    0.32205E-17   0.42587E-09
+               8       1    0.45551E-17   0.60236E-09
+               8       2   -0.96758E-17   0.12795E-08
+               8       3    0.69034E-12   0.91288E-04
+               8       4    0.21923E-17   0.28991E-09
+               8       5   -0.54371E-19   0.71898E-11
+               8       6   -0.42586E-19   0.56315E-11
+               8       7    0.26590E-15   0.35162E-07
+               8       8    0.31722E-10   0.41948E-02
+               9       1    0.27877E-20   0.36864E-12
+               9       2   -0.59248E-20   0.78347E-12
+               9       3    0.42384E-15   0.56048E-07
+               9       4    0.14042E-20   0.18569E-12
+               9       5    0.40699E-23   0.53820E-15
+               9       6   -0.21183E-22   0.28012E-14
+               9       7    0.10746E-18   0.14210E-10
+               9       8    0.65915E-14   0.87164E-06
+               9       9    0.12219E-16   0.16158E-08
+              10       1    0.31007E-21   0.41003E-13
+              10       2   -0.66168E-21   0.87499E-13
+              10       3    0.48232E-16   0.63781E-08
+              10       4    0.19908E-21   0.26326E-13
+              10       5    0.22625E-22   0.29918E-14
+              10       6   -0.79321E-26   0.10489E-17
+              10       7    0.13180E-20   0.17429E-12
+              10       8    0.10235E-16   0.13535E-08
+              10       9    0.80605E-20   0.10659E-11
+              10      10    0.19570E-18   0.25879E-10
+              11       1   -0.52050E-23   0.68829E-15
+              11       2    0.11109E-22   0.14690E-14
+              11       3   -0.81020E-18   0.10714E-09
+              11       4   -0.33606E-23   0.44439E-15
+              11       5   -0.38821E-24   0.51336E-16
+              11       6   -0.59473E-27   0.78645E-19
+              11       7   -0.20781E-22   0.27480E-14
+              11       8   -0.15970E-18   0.21118E-10
+              11       9   -0.12506E-21   0.16538E-13
+              11      10   -0.26601E-20   0.35176E-12
+              11      11    0.55687E-22   0.73639E-14
+              12       1    0.16696E-21   0.22079E-13
+              12       2   -0.35657E-21   0.47152E-13
+              12       3    0.26079E-16   0.34486E-08
+              12       4    0.11076E-21   0.14647E-13
+              12       5    0.13758E-22   0.18193E-14
+              12       6    0.12879E-24   0.17031E-16
+              12       7    0.47996E-21   0.63469E-13
+              12       8    0.35656E-17   0.47150E-09
+              12       9    0.27314E-20   0.36119E-12
+              12      10    0.10225E-19   0.13521E-11
+              12      11   -0.23491E-21   0.31064E-13
+              12      12    0.60348E-19   0.79802E-11
+              13       1   -0.11879E-21   0.15709E-13
+              13       2    0.25371E-21   0.33550E-13
+              13       3   -0.18561E-16   0.24544E-08
+              13       4   -0.78992E-22   0.10446E-13
+              13       5   -0.98692E-23   0.13051E-14
+              13       6   -0.98228E-25   0.12989E-16
+              13       7   -0.33109E-21   0.43782E-13
+              13       8   -0.24561E-17   0.32479E-09
+              13       9   -0.18786E-20   0.24842E-12
+              13      10   -0.63387E-20   0.83821E-12
+              13      11    0.14283E-21   0.18888E-13
+              13      12   -0.40596E-19   0.53682E-11
+              13      13    0.30699E-19   0.40596E-11
+              14       1   -0.96953E-22   0.12821E-13
+              14       2    0.20723E-21   0.27404E-13
+              14       3   -0.15210E-16   0.20113E-08
+              14       4   -0.66426E-22   0.87840E-14
+              14       5   -0.88819E-23   0.11745E-14
+              14       6   -0.14613E-24   0.19324E-16
+              14       7   -0.17380E-21   0.22983E-13
+              14       8   -0.13037E-17   0.17240E-09
+              14       9   -0.98334E-21   0.13003E-12
+              14      10   -0.13612E-20   0.18000E-12
+              14      11    0.26708E-22   0.35318E-14
+              14      12   -0.24889E-20   0.32912E-12
+              14      13    0.20199E-20   0.26711E-12
+              14      14    0.21894E-19   0.28952E-11
+              15       1   -0.17376E-21   0.22977E-13
+              15       2    0.37156E-21   0.49134E-13
+              15       3   -0.27321E-16   0.36128E-08
+              15       4   -0.12092E-21   0.15990E-13
+              15       5   -0.16684E-22   0.22063E-14
+              15       6   -0.32064E-24   0.42400E-16
+              15       7   -0.23453E-21   0.31013E-13
+              15       8   -0.18267E-17   0.24156E-09
+              15       9   -0.13744E-20   0.18175E-12
+              15      10   -0.14491E-20   0.19162E-12
+              15      11    0.27512E-22   0.36381E-14
+              15      12   -0.19278E-20   0.25492E-12
+              15      13    0.14992E-20   0.19824E-12
+              15      14    0.76313E-20   0.10091E-11
+              15      15    0.73262E-19   0.96880E-11
+              16       1    0.20148E-21   0.26643E-13
+              16       2   -0.43123E-21   0.57025E-13
+              16       3    0.31821E-16   0.42079E-08
+              16       4    0.14431E-21   0.19083E-13
+              16       5    0.20971E-22   0.27732E-14
+              16       6    0.49152E-24   0.64998E-16
+              16       7    0.13024E-21   0.17222E-13
+              16       8    0.12508E-17   0.16541E-09
+              16       9    0.94973E-21   0.12559E-12
+              16      10    0.74059E-21   0.97933E-13
+              16      11   -0.13579E-22   0.17957E-14
+              16      12    0.72989E-21   0.96518E-13
+              16      13   -0.54806E-21   0.72474E-13
+              16      14   -0.11030E-20   0.14586E-12
+              16      15   -0.42723E-20   0.56495E-12
+              16      16    0.10758E-18   0.14227E-10
+              17       1   -0.78814E-21   0.10422E-12
+              17       2    0.16882E-20   0.22324E-12
+              17       3   -0.12495E-15   0.16523E-07
+              17       4   -0.57774E-21   0.76398E-13
+              17       5   -0.87078E-22   0.11515E-13
+              17       6   -0.22774E-23   0.30116E-15
+              17       7   -0.13607E-21   0.17993E-13
+              17       8   -0.27988E-17   0.37010E-09
+              17       9   -0.22008E-20   0.29102E-12
+              17      10   -0.15937E-20   0.21075E-12
+              17      11    0.28785E-22   0.38064E-14
+              17      12   -0.13908E-20   0.18391E-12
+              17      13    0.10309E-20   0.13632E-12
+              17      14    0.15858E-20   0.20970E-12
+              17      15    0.45108E-20   0.59650E-12
+              17      16   -0.22259E-19   0.29435E-11
+              17      17    0.17937E-17   0.23720E-09
+              18       1   -0.39779E-21   0.52603E-13
+              18       2    0.85274E-21   0.11276E-12
+              18       3   -0.63305E-16   0.83713E-08
+              18       4   -0.29799E-21   0.39405E-13
+              18       5   -0.46302E-22   0.61228E-14
+              18       6   -0.13082E-23   0.17299E-15
+              18       7    0.82725E-22   0.10939E-13
+              18       8   -0.61984E-18   0.81966E-10
+              18       9   -0.54891E-21   0.72587E-13
+              18      10   -0.46012E-21   0.60845E-13
+              18      11    0.82482E-23   0.10907E-14
+              18      12   -0.37738E-21   0.49903E-13
+              18      13    0.27788E-21   0.36746E-13
+              18      14    0.37589E-21   0.49707E-13
+              18      15    0.94354E-21   0.12477E-12
+              18      16   -0.26419E-20   0.34936E-12
+              18      17    0.38593E-19   0.51035E-11
+              18      18    0.50313E-18   0.66532E-10
+              19       1   -0.53286E-18   0.70463E-10
+              19       2    0.11424E-17   0.15106E-09
+              19       3   -0.84830E-13   0.11218E-04
+              19       4   -0.39998E-18   0.52892E-10
+              19       5   -0.62317E-19   0.82406E-11
+              19       6   -0.17717E-20   0.23429E-12
+              19       7    0.12839E-18   0.16978E-10
+              19       8   -0.74145E-15   0.98048E-07
+              19       9   -0.67296E-18   0.88990E-10
+              19      10   -0.58383E-18   0.77204E-10
+              19      11    0.10462E-19   0.13834E-11
+              19      12   -0.47707E-18   0.63087E-10
+              19      13    0.35115E-18   0.46435E-10
+              19      14    0.47105E-18   0.62290E-10
+              19      15    0.11731E-17   0.15513E-09
+              19      16   -0.31850E-17   0.42117E-09
+              19      17    0.42848E-16   0.56660E-08
+              19      18    0.54084E-15   0.71520E-07
+              19      19    0.91187E-12   0.12058E-03
+              20       1   -0.18384E-21   0.24311E-13
+              20       2    0.39438E-21   0.52152E-13
+              20       3   -0.29355E-16   0.38818E-08
+              20       4   -0.14021E-21   0.18541E-13
+              20       5   -0.22287E-22   0.29471E-14
+              20       6   -0.66229E-24   0.87580E-16
+              20       7    0.88799E-22   0.11743E-13
+              20       8   -0.36322E-19   0.48031E-11
+              20       9   -0.79246E-22   0.10479E-13
+              20      10   -0.12917E-21   0.17082E-13
+              20      11    0.23125E-23   0.30579E-15
+              20      12   -0.10392E-21   0.13742E-13
+              20      13    0.76321E-22   0.10092E-13
+              20      14    0.97646E-22   0.12912E-13
+              20      15    0.23217E-21   0.30702E-13
+              20      16   -0.52916E-21   0.69974E-13
+              20      17    0.47539E-20   0.62865E-12
+              20      18    0.10249E-19   0.13553E-11
+              20      19    0.17108E-16   0.22624E-08
+              20      20    0.11813E-18   0.15621E-10
+
+              *** VELOCITY-TYPE QUANTITY ***
+
+           MAXIMUM TERM = 0.12505E-01
+
+             MODE  MODE   COVARIANCE    COVARIANCE
+               I     J       TERM         RATIO
+
+               1       1    0.88311E-14   0.70622E-12
+               2       1    0.28197E-16   0.22549E-14
+               2       2    0.34599E-12   0.27669E-10
+               3       1   -0.53456E-11   0.42748E-09
+               3       2   -0.48855E-10   0.39070E-08
+               3       3    0.12505E-01    1.0000    
+               4       1   -0.50841E-16   0.40657E-14
+               4       2    0.11224E-15   0.89760E-14
+               4       3    0.95482E-10   0.76357E-08
+               4       4    0.22828E-11   0.18255E-09
+               5       1   -0.12330E-16   0.98606E-15
+               5       2    0.50771E-16   0.40601E-14
+               5       3    0.12425E-11   0.99359E-10
+               5       4    0.33980E-14   0.27173E-12
+               5       5    0.15084E-12   0.12062E-10
+               6       1   -0.57857E-18   0.46268E-16
+               6       2    0.30330E-17   0.24255E-15
+               6       3   -0.36954E-12   0.29552E-10
+               6       4    0.37077E-16   0.29650E-14
+               6       5    0.68734E-16   0.54966E-14
+               6       6    0.33932E-15   0.27135E-13
+               7       1    0.28725E-15   0.22971E-13
+               7       2   -0.18401E-14   0.14715E-12
+               7       3    0.36448E-09   0.29147E-07
+               7       4    0.24592E-15   0.19666E-13
+               7       5   -0.30731E-14   0.24575E-12
+               7       6   -0.67307E-15   0.53825E-13
+               7       7    0.78746E-10   0.62973E-08
+               8       1    0.10432E-11   0.83421E-10
+               8       2   -0.70632E-11   0.56484E-09
+               8       3    0.15086E-05   0.12064E-03
+               8       4    0.12363E-10   0.98865E-09
+               8       5   -0.24975E-11   0.19973E-09
+               8       6   -0.85891E-12   0.68687E-10
+               8       7    0.72455E-08   0.57942E-06
+               8       8    0.98535E-03   0.78798E-01
+               9       1    0.67067E-15   0.53633E-13
+               9       2   -0.45921E-14   0.36723E-12
+               9       3    0.99404E-09   0.79493E-07
+               9       4    0.92776E-14   0.74193E-12
+               9       5   -0.72874E-15   0.58277E-13
+               9       6   -0.42643E-15   0.34101E-13
+               9       7    0.29883E-11   0.23897E-09
+               9       8    0.21040E-06   0.16826E-04
+               9       9    0.40151E-09   0.32109E-07
+              10       1    0.11920E-15   0.95324E-14
+              10       2   -0.88223E-15   0.70552E-13
+              10       3    0.20673E-09   0.16532E-07
+              10       4    0.30819E-14   0.24646E-12
+              10       5    0.68664E-15   0.54910E-13
+              10       6    0.18646E-16   0.14911E-14
+              10       7    0.31725E-13   0.25371E-11
+              10       8    0.35304E-09   0.28232E-07
+              10       9    0.29635E-12   0.23699E-10
+              10      10    0.10798E-10   0.86350E-09
+              11       1   -0.20377E-17   0.16295E-15
+              11       2    0.15115E-16   0.12087E-14
+              11       3   -0.35486E-11   0.28378E-09
+              11       4   -0.53299E-16   0.42623E-14
+              11       5   -0.12043E-16   0.96310E-15
+              11       6   -0.34743E-18   0.27784E-16
+              11       7   -0.48188E-15   0.38536E-13
+              11       8   -0.54550E-11   0.43623E-09
+              11       9   -0.45682E-14   0.36532E-12
+              11      10   -0.14818E-12   0.11850E-10
+              11      11    0.31334E-14   0.25058E-12
+              12       1    0.72014E-16   0.57589E-14
+              12       2   -0.54013E-15   0.43194E-13
+              12       3    0.12802E-09   0.10237E-07
+              12       4    0.19901E-14   0.15915E-12
+              12       5    0.47735E-15   0.38173E-13
+              12       6    0.17003E-16   0.13597E-14
+              12       7    0.78671E-14   0.62913E-12
+              12       8    0.11151E-09   0.89172E-08
+              12       9    0.93604E-13   0.74855E-11
+              12      10    0.59410E-12   0.47510E-10
+              12      11   -0.13824E-13   0.11055E-11
+              12      12    0.37678E-11   0.30131E-09
+              13       1   -0.51710E-16   0.41353E-14
+              13       2    0.38823E-15   0.31046E-13
+              13       3   -0.92089E-10   0.73643E-08
+              13       4   -0.14357E-14   0.11481E-12
+              13       5   -0.34595E-15   0.27666E-13
+              13       6   -0.12493E-16   0.99907E-15
+              13       7   -0.51386E-14   0.41093E-12
+              13       8   -0.75858E-10   0.60663E-08
+              13       9   -0.63787E-13   0.51010E-11
+              13      10   -0.36947E-12   0.29547E-10
+              13      11    0.84341E-14   0.67447E-12
+              13      12   -0.25468E-11   0.20367E-09
+              13      13    0.19356E-11   0.15479E-09
+              14       1   -0.48008E-16   0.38392E-14
+              14       2    0.36507E-15   0.29195E-13
+              14       3   -0.87504E-10   0.69976E-08
+              14       4   -0.14118E-14   0.11290E-12
+              14       5   -0.35805E-15   0.28633E-13
+              14       6   -0.14796E-16   0.11832E-14
+              14       7    0.55036E-15   0.44012E-13
+              14       8   -0.29364E-10   0.23482E-08
+              14       9   -0.26536E-13   0.21221E-11
+              14      10   -0.81447E-13   0.65133E-11
+              14      11    0.16259E-14   0.13002E-12
+              14      12   -0.16452E-12   0.13157E-10
+              14      13    0.13446E-12   0.10753E-10
+              14      14    0.15830E-11   0.12659E-09
+              15       1   -0.93013E-16   0.74382E-14
+              15       2    0.71220E-15   0.56955E-13
+              15       3   -0.17163E-09   0.13725E-07
+              15       4   -0.28151E-14   0.22512E-12
+              15       5   -0.72991E-15   0.58371E-13
+              15       6   -0.31688E-16   0.25340E-14
+              15       7    0.55701E-14   0.44544E-12
+              15       8   -0.25259E-10   0.20200E-08
+              15       9   -0.26998E-13   0.21591E-11
+              15      10   -0.86312E-13   0.69024E-11
+              15      11    0.16730E-14   0.13379E-12
+              15      12   -0.12940E-12   0.10348E-10
+              15      13    0.10147E-12   0.81148E-11
+              15      14    0.57172E-12   0.45720E-10
+              15      15    0.57511E-11   0.45991E-09
+              16       1    0.12770E-15   0.10212E-13
+              16       2   -0.99060E-15   0.79218E-13
+              16       3    0.24107E-09   0.19279E-07
+              16       4    0.40656E-14   0.32512E-12
+              16       5    0.10906E-14   0.87217E-13
+              16       6    0.50621E-16   0.40482E-14
+              16       7   -0.17246E-13   0.13792E-11
+              16       8   -0.27604E-10   0.22075E-08
+              16       9   -0.98317E-14   0.78624E-12
+              16      10    0.40155E-13   0.32112E-11
+              16      11   -0.76110E-15   0.60865E-13
+              16      12    0.47694E-13   0.38141E-11
+              16      13   -0.36275E-13   0.29009E-11
+              16      14   -0.85252E-13   0.68175E-11
+              16      15   -0.35576E-12   0.28450E-10
+              16      16    0.10078E-10   0.80592E-09
+              17       1   -0.58976E-15   0.47163E-13
+              17       2    0.46239E-14   0.36977E-12
+              17       3   -0.11339E-08   0.90680E-07
+              17       4   -0.19507E-13   0.15600E-11
+              17       5   -0.53484E-14   0.42771E-12
+              17       6   -0.25776E-15   0.20613E-13
+              17       7    0.10849E-12   0.86759E-11
+              17       8    0.29898E-09   0.23910E-07
+              17       9    0.17116E-12   0.13687E-10
+              17      10   -0.61946E-13   0.49538E-11
+              17      11    0.11970E-14   0.95723E-13
+              17      12   -0.76860E-13   0.61464E-11
+              17      13    0.58243E-13   0.46577E-11
+              17      14    0.11549E-12   0.92358E-11
+              17      15    0.36916E-12   0.29522E-10
+              17      16   -0.22012E-11   0.17603E-09
+              17      17    0.19958E-09   0.15960E-07
+              18       1   -0.35923E-15   0.28727E-13
+              18       2    0.28446E-14   0.22748E-12
+              18       3   -0.70240E-09   0.56171E-07
+              18       4   -0.12285E-13   0.98242E-12
+              18       5   -0.34244E-14   0.27385E-12
+              18       6   -0.16937E-15   0.13545E-13
+              18       7    0.79632E-13   0.63681E-11
+              18       8    0.25744E-09   0.20587E-07
+              18       9    0.15840E-12   0.12667E-10
+              18      10    0.12289E-15   0.98274E-14
+              18      11    0.35064E-16   0.28041E-14
+              18      12   -0.99598E-14   0.79648E-12
+              18      13    0.78773E-14   0.62995E-12
+              18      14    0.20235E-13   0.16182E-11
+              18      15    0.63950E-13   0.51140E-11
+              18      16   -0.25051E-12   0.20033E-10
+              18      17    0.45155E-11   0.36111E-09
+              18      18    0.67898E-10   0.54298E-08
+              19       1   -0.49074E-12   0.39245E-10
+              19       2    0.38896E-11   0.31105E-09
+              19       3   -0.96105E-06   0.76855E-04
+              19       4   -0.16833E-10   0.13461E-08
+              19       5   -0.46986E-11   0.37575E-09
+              19       6   -0.23287E-12   0.18623E-10
+              19       7    0.11035E-09   0.88243E-08
+              19       8    0.36007E-06   0.28794E-04
+              19       9    0.22235E-09   0.17781E-07
+              19      10    0.37193E-11   0.29743E-09
+              19      11   -0.16538E-13   0.13225E-11
+              19      12   -0.10400E-10   0.83170E-09
+              19      13    0.83778E-11   0.66997E-09
+              19      14    0.23841E-10   0.19065E-08
+              19      15    0.76502E-10   0.61179E-08
+              19      16   -0.29790E-09   0.23823E-07
+              19      17    0.50087E-08   0.40054E-06
+              19      18    0.73685E-07   0.58926E-05
+              19      19    0.12555E-03   0.10040E-01
+              20       1   -0.20004E-15   0.15997E-13
+              20       2    0.15969E-14   0.12770E-12
+              20       3   -0.39642E-09   0.31702E-07
+              20       4   -0.70175E-14   0.56119E-12
+              20       5   -0.19781E-14   0.15819E-12
+              20       6   -0.99436E-16   0.79519E-14
+              20       7    0.49533E-13   0.39612E-11
+              20       8    0.17068E-09   0.13649E-07
+              20       9    0.10754E-12   0.85998E-11
+              20      10    0.10651E-13   0.85179E-12
+              20      11   -0.17156E-15   0.13719E-13
+              20      12    0.36823E-14   0.29447E-12
+              20      13   -0.24527E-14   0.19614E-12
+              20      14    0.91874E-15   0.73471E-13
+              20      15    0.72681E-14   0.58123E-12
+              20      16   -0.38697E-13   0.30946E-11
+              20      17    0.51506E-12   0.41189E-10
+              20      18    0.14452E-11   0.11557E-09
+              20      19    0.24617E-08   0.19686E-06
+              20      20    0.19272E-10   0.15411E-08
+
+             *** ACCELERATION-TYPE QUANTITY ***
+
+           MAXIMUM TERM =  34972.    
+
+             MODE  MODE   COVARIANCE    COVARIANCE
+               I     J       TERM         RATIO
+
+               1       1    0.43734E-08   0.12506E-12
+               2       1   -0.24038E-07   0.68735E-12
+               2       2    0.37839E-06   0.10820E-10
+               3       1    0.60982E-02   0.17438E-06
+               3       2   -0.50615E-01   0.14473E-05
+               3       3     33455.       0.95662    
+               4       1    0.11240E-06   0.32142E-11
+               4       2   -0.93216E-06   0.26655E-10
+               4       3    0.23704       0.67782E-05
+               4       4    0.17487E-04   0.50002E-09
+               5       1    0.32679E-07   0.93446E-12
+               5       2   -0.27099E-06   0.77488E-11
+               5       3    0.68855E-01   0.19689E-05
+               5       4    0.12958E-05   0.37053E-10
+               5       5    0.17950E-05   0.51328E-10
+               6       1    0.17066E-08   0.48799E-13
+               6       2   -0.14151E-07   0.40464E-12
+               6       3    0.35947E-02   0.10279E-06
+               6       4    0.66728E-07   0.19081E-11
+               6       5    0.20110E-07   0.57503E-12
+               6       6    0.57487E-08   0.16438E-12
+               7       1   -0.94274E-06   0.26957E-10
+               7       2    0.78170E-05   0.22352E-09
+               7       3    -1.9853       0.56769E-04
+               7       4   -0.36708E-04   0.10496E-08
+               7       5   -0.10732E-04   0.30687E-09
+               7       6   -0.57103E-06   0.16328E-10
+               7       7    0.22350E-02   0.63908E-07
+               8       1   -0.35337E-02   0.10104E-06
+               8       2    0.29300E-01   0.83783E-06
+               8       3    -7441.1       0.21278    
+               8       4   -0.13750       0.39318E-05
+               8       5   -0.40117E-01   0.11471E-05
+               8       6   -0.21132E-02   0.60425E-07
+               8       7     1.3596       0.38878E-04
+               8       8     34972.        1.0000    
+               9       1   -0.22865E-05   0.65381E-10
+               9       2    0.18959E-04   0.54212E-09
+               9       3    -4.8148       0.13768E-03
+               9       4   -0.88960E-04   0.25438E-08
+               9       5   -0.25947E-04   0.74194E-09
+               9       6   -0.13651E-05   0.39035E-10
+               9       7    0.83542E-03   0.23889E-07
+               9       8     9.5418       0.27284E-03
+               9       9    0.15023E-01   0.42957E-06
+              10       1   -0.42413E-06   0.12128E-10
+              10       2    0.35168E-05   0.10056E-09
+              10       3   -0.89306       0.25537E-04
+              10       4   -0.16490E-04   0.47153E-09
+              10       5   -0.48024E-05   0.13732E-09
+              10       6   -0.25149E-06   0.71912E-11
+              10       7    0.14077E-03   0.40251E-08
+              10       8    0.53863       0.15402E-04
+              10       9    0.35181E-03   0.10060E-07
+              10      10    0.65951E-03   0.18859E-07
+              11       1    0.72583E-08   0.20755E-12
+              11       2   -0.60183E-07   0.17209E-11
+              11       3    0.15283E-01   0.43702E-06
+              11       4    0.28220E-06   0.80693E-11
+              11       5    0.82181E-07   0.23499E-11
+              11       6    0.43033E-08   0.12305E-12
+              11       7   -0.24071E-05   0.68831E-10
+              11       8   -0.91967E-02   0.26298E-06
+              11       9   -0.60017E-05   0.17162E-09
+              11      10   -0.93456E-05   0.26723E-09
+              11      11    0.19499E-06   0.55756E-11
+              12       1   -0.25787E-06   0.73737E-11
+              12       2    0.21382E-05   0.61140E-10
+              12       3   -0.54297       0.15526E-04
+              12       4   -0.10025E-04   0.28666E-09
+              12       5   -0.29190E-05   0.83468E-10
+              12       6   -0.15280E-06   0.43691E-11
+              12       7    0.85241E-04   0.24374E-08
+              12       8    0.32375       0.92576E-05
+              12       9    0.21063E-03   0.60228E-08
+              12      10    0.73342E-04   0.20972E-08
+              12      11   -0.14781E-05   0.42266E-10
+              12      12    0.25889E-03   0.74029E-08
+              13       1    0.18525E-06   0.52971E-11
+              13       2   -0.15360E-05   0.43922E-10
+              13       3    0.39006       0.11154E-04
+              13       4    0.72016E-05   0.20593E-09
+              13       5    0.20969E-05   0.59961E-10
+              13       6    0.10976E-06   0.31385E-11
+              13       7   -0.61220E-04   0.17506E-08
+              13       8   -0.23242       0.66460E-05
+              13       9   -0.15118E-03   0.43228E-08
+              13      10   -0.49429E-04   0.14134E-08
+              13      11    0.97553E-06   0.27895E-10
+              13      12   -0.17678E-03   0.50548E-08
+              13      13    0.13425E-03   0.38388E-08
+              14       1    0.17291E-06   0.49443E-11
+              14       2   -0.14337E-05   0.40996E-10
+              14       3    0.36407       0.10411E-04
+              14       4    0.67213E-05   0.19219E-09
+              14       5    0.19568E-05   0.55953E-10
+              14       6    0.10239E-06   0.29278E-11
+              14       7   -0.56977E-04   0.16292E-08
+              14       8   -0.21539       0.61591E-05
+              14       9   -0.13982E-03   0.39981E-08
+              14      10   -0.30956E-04   0.88519E-09
+              14      11    0.54554E-06   0.15599E-10
+              14      12   -0.26776E-04   0.76564E-09
+              14      13    0.20375E-04   0.58262E-09
+              14      14    0.12515E-03   0.35786E-08
+              15       1    0.33583E-06   0.96030E-11
+              15       2   -0.27846E-05   0.79624E-10
+              15       3    0.70711       0.20220E-04
+              15       4    0.13054E-04   0.37327E-09
+              15       5    0.38000E-05   0.10866E-09
+              15       6    0.19880E-06   0.56848E-11
+              15       7   -0.11052E-03   0.31603E-08
+              15       8   -0.41713       0.11928E-04
+              15       9   -0.27059E-03   0.77373E-08
+              15      10   -0.55848E-04   0.15970E-08
+              15      11    0.96991E-06   0.27734E-10
+              15      12   -0.39605E-04   0.11325E-08
+              15      13    0.29086E-04   0.83169E-09
+              15      14    0.63636E-04   0.18196E-08
+              15      15    0.49194E-03   0.14067E-07
+              16       1   -0.46265E-06   0.13229E-10
+              16       2    0.38361E-05   0.10969E-09
+              16       3   -0.97412       0.27855E-04
+              16       4   -0.17982E-04   0.51418E-09
+              16       5   -0.52339E-05   0.14966E-09
+              16       6   -0.27374E-06   0.78275E-11
+              16       7    0.15195E-03   0.43450E-08
+              16       8    0.57221       0.16362E-04
+              16       9    0.37084E-03   0.10604E-07
+              16      10    0.72117E-04   0.20622E-08
+              16      11   -0.12403E-05   0.35465E-10
+              16      12    0.45798E-04   0.13096E-08
+              16      13   -0.33072E-04   0.94567E-09
+              16      14   -0.35334E-04   0.10104E-08
+              16      15   -0.85588E-04   0.24474E-08
+              16      16    0.10215E-02   0.29210E-07
+              17       1    0.21386E-05   0.61154E-10
+              17       2   -0.17733E-04   0.50706E-09
+              17       3     4.5029       0.12876E-03
+              17       4    0.83116E-04   0.23767E-08
+              17       5    0.24190E-04   0.69170E-09
+              17       6    0.12649E-05   0.36170E-10
+              17       7   -0.70146E-03   0.20058E-07
+              17       8    -2.6382       0.75439E-04
+              17       9   -0.17090E-02   0.48867E-07
+              17      10   -0.32548E-03   0.93069E-08
+              17      11    0.55829E-05   0.15964E-09
+              17      12   -0.20163E-03   0.57656E-08
+              17      13    0.14514E-03   0.41503E-08
+              17      14    0.14152E-03   0.40466E-08
+              17      15    0.28954E-03   0.82794E-08
+              17      16   -0.57726E-03   0.16507E-07
+              17      17    0.23878E-01   0.68277E-06
+              18       1    0.13003E-05   0.37181E-10
+              18       2   -0.10781E-04   0.30829E-09
+              18       3     2.7377       0.78284E-04
+              18       4    0.50530E-04   0.14449E-08
+              18       5    0.14705E-04   0.42048E-09
+              18       6    0.76881E-06   0.21984E-10
+              18       7   -0.42602E-03   0.12182E-07
+              18       8    -1.6009       0.45777E-04
+              18       9   -0.10367E-02   0.29643E-07
+              18      10   -0.19538E-03   0.55868E-08
+              18      11    0.33477E-05   0.95725E-10
+              18      12   -0.11990E-03   0.34286E-08
+              18      13    0.86217E-04   0.24653E-08
+              18      14    0.81949E-04   0.23433E-08
+              18      15    0.16206E-03   0.46340E-08
+              18      16   -0.24298E-03   0.69480E-08
+              18      17    0.15501E-02   0.44324E-07
+              18      18    0.97893E-02   0.27992E-06
+              19       1    0.17756E-02   0.50774E-07
+              19       2   -0.14723E-01   0.42100E-06
+              19       3     3738.6       0.10690    
+              19       4    0.69003E-01   0.19731E-05
+              19       5    0.20081E-01   0.57420E-06
+              19       6    0.10498E-02   0.30020E-07
+              19       7   -0.58172       0.16634E-04
+              19       8    -2185.8       0.62503E-01
+              19       9    -1.4154       0.40473E-04
+              19      10   -0.26657       0.76225E-05
+              19      11    0.45671E-02   0.13060E-06
+              19      12   -0.16350       0.46752E-05
+              19      13    0.11756       0.33615E-05
+              19      14    0.11159       0.31909E-05
+              19      15    0.22033       0.63003E-05
+              19      16   -0.32727       0.93582E-05
+              19      17     1.9813       0.56656E-04
+              19      18     10.895       0.31154E-03
+              19      19     18457.       0.52776    
+              20       1    0.72050E-06   0.20603E-10
+              20       2   -0.59741E-05   0.17083E-09
+              20       3     1.5170       0.43378E-04
+              20       4    0.27998E-04   0.80060E-09
+              20       5    0.81472E-05   0.23297E-09
+              20       6    0.42591E-06   0.12179E-10
+              20       7   -0.23589E-03   0.67451E-08
+              20       8   -0.88592       0.25332E-04
+              20       9   -0.57357E-03   0.16401E-07
+              20      10   -0.10754E-03   0.30750E-08
+              20      11    0.18417E-05   0.52662E-10
+              20      12   -0.65742E-04   0.18799E-08
+              20      13    0.47253E-04   0.13512E-08
+              20      14    0.44531E-04   0.12733E-08
+              20      15    0.87233E-04   0.24944E-08
+              20      16   -0.12419E-03   0.35513E-08
+              20      17    0.62326E-03   0.17822E-07
+              20      18    0.55290E-03   0.15810E-07
+              20      19    0.83153       0.23777E-04
+              20      20    0.33393E-02   0.95486E-07
+
+
+ ***** SUMMARY OF OUTPUT QUANTITIES COMPUTED *****
+           AND WRITTEN ON RESULTS FILE
+
+     DISPLACEMENT-TYPE QUANTITIES COMPUTED
+      AND WRITTEN ON RESULTS FILE AS LOAD STEP  3
+      VALUES ARE RELATIVE TO BASE
+
+      THESE ARE STATISTICAL QUANTITIES WHICH
+      CANNOT BE COMBINED OR TRANSFORMED IN ANY
+      VECTORIAL SENSE
+
+
+     VELOCITY-TYPE QUANTITIES COMPUTED
+      AND WRITTEN ON RESULTS FILE AS LOAD STEP  4
+      VALUES ARE ABSOLUTE
+
+      THESE ARE STATISTICAL QUANTITIES WHICH
+      CANNOT BE COMBINED OR TRANSFORMED IN ANY
+      VECTORIAL SENSE
+
+
+     ACCELERATION-TYPE QUANTITIES COMPUTED
+      AND WRITTEN ON RESULTS FILE AS LOAD STEP  5
+      VALUES ARE ABSOLUTE
+
+      THESE ARE STATISTICAL QUANTITIES WHICH
+      CANNOT BE COMBINED OR TRANSFORMED IN ANY
+      VECTORIAL SENSE
+
+ *************** Write FE CONNECTORS *********
+
+ WRITE OUT CONSTRAINT EQUATIONS TO FILE= file.ce                                                                                                                                                                                                                                                             
+
+ FINISH SOLUTION PROCESSING
+
+
+ ***** ROUTINE COMPLETED *****  CP =         0.781
+
+
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2025 R2          25.2     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   16:06:19  JUN 05, 2026 CP=      0.797
+
+ wbnew--Random Vibration (B5)                                                  
+
+
+
+          ***** MAPDL RESULTS INTERPRETATION (POST1) *****
+
+ *** NOTE ***                            CP =       0.797   TIME= 16:06:19
+ Reading results into the database (SET command) will update the current 
+ displacement and force boundary conditions in the database with the     
+ values from the results file for that load set.  Note that any          
+ subsequent solutions will use these values unless action is taken to    
+ either SAVE the current values or not overwrite them (/EXIT,NOSAVE).    
+
+ ***** SUMMATION OF STATIC   FORCES AND MOMENTS IN THE GLOBAL COORDINATE SYSTEM *****
+                    (Spectrum Analysis summation is used)
+  FX  =  0.1800649    
+  FY  =   872.5929    
+  FZ  =  0.7788904E-01
+  MX  =   508.9171    
+  MY  =  0.2328840E-01
+  MZ  =  0.2448161E-02
+
+ SUMMATION POINT=-0.18022E-18 0.28835E-17  1.0000    
+
+ PRINTOUT RESUMED BY /GOP
+
+ *** NOTE ***                            CP =       0.828   TIME= 16:06:19
+ Write parameters to file= spectrum_reaction_parms.txt.                  
+
+ *** NOTE ***                            CP =       0.828   TIME= 16:06:19
+ Parameters written.  Lines= 28.                                         
+
+ *** WARNING ***                         CP =       0.828   TIME= 16:06:19
+ Parameters with a "undefined" value of 7.888609052E-31 were             
+  not written to file spectrum_reaction_parms.txt.                       
+
+ EXIT THE MAPDL POST1 DATABASE PROCESSOR
+
+
+ ***** ROUTINE COMPLETED *****  CP =         0.828
+
+
+
+ *GET  _WALLASOL  FROM  ACTI  ITEM=TIME WALL  VALUE=  16.1052778    
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2025 R2          25.2     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   16:06:19  JUN 05, 2026 CP=      0.828
+
+ wbnew--Random Vibration (B5)                                                  
+
+
+
+          ***** MAPDL RESULTS INTERPRETATION (POST1) *****
+
+ Set Encoding of XML File to:ISO-8859-1
+
+ Set Output of XML File to:
+     PARM,     ,     ,     ,     ,     ,     ,     ,     ,     ,     ,     ,
+         ,     ,     ,     ,     ,     ,     ,
+
+ DATABASE WRITTEN ON FILE  parm.xml                                                                                                                                                                                                                                                            
+
+ EXIT THE MAPDL POST1 DATABASE PROCESSOR
+
+
+ ***** ROUTINE COMPLETED *****  CP =         0.828
+
+
+
+ PRINTOUT RESUMED BY /GOP
+
+ *GET  _WALLDONE  FROM  ACTI  ITEM=TIME WALL  VALUE=  16.1052778    
+
+ PARAMETER _PREPTIME =     271.0000000    
+
+ PARAMETER _SOLVTIME =     1.000000000    
+
+ PARAMETER _POSTTIME =     0.000000000    
+
+ PARAMETER _TOTALTIM =     272.0000000    
+
+ *GET  _DLBRATIO  FROM  ACTI  ITEM=SOLU DLBR  VALUE=  1.00000000    
+
+ *GET  _COMBTIME  FROM  ACTI  ITEM=SOLU COMB  VALUE= 0.349868000E-01
+
+ *GET  _SSMODE   FROM  ACTI  ITEM=SOLU SSMM  VALUE=  0.00000000    
+
+ *GET  _NDOFS    FROM  ACTI  ITEM=SOLU NDOF  VALUE=  0.00000000    
+
+ /FCLEAN COMMAND REMOVING ALL LOCAL FILES
+ --- Total number of nodes = 4845
+ --- Total number of elements = 720
+ --- Element load balance ratio = 1
+ --- Time to combine distributed files = 3.49868E-02
+ --- Sparse memory mode = 0
+ --- Number of DOF = 0
+
+ EXIT MAPDL WITHOUT SAVING DATABASE
+
+
+ NUMBER OF WARNING MESSAGES ENCOUNTERED=          1
+ NUMBER OF ERROR   MESSAGES ENCOUNTERED=          0
+
++--------------------- M A P D L   S T A T I S T I C S ------------------------+
+
+Release: 2025 R2            Build: 25.2       Update: UP20250519   Platform: WINDOWS x64 
+Date Run: 06/05/2026   Time: 16:06     Process ID: 12040
+Operating System: Windows 11  (Build: 26200)
+
+Processor Model: 13th Gen Intel(R) Core(TM) i5-13420H
+
+Compiler: Intel(R) Fortran Compiler Classic Version 2021.9  (Build: 20230302)
+          Intel(R) C/C++ Compiler Classic Version 2021.9  (Build: 20230302)
+          Intel(R) oneAPI Math Kernel Library Version 2024.2.3-Product Build 20250403
+
+Number of machines requested            :    1
+Total number of cores available         :   12
+Number of physical cores available      :    8
+Number of processes requested           :    4
+Number of threads per process requested :    1
+Total number of cores requested         :    4 (Distributed Memory Parallel)               
+MPI Type: INTELMPI
+MPI Version: Intel(R) MPI Library 2021.14 for Windows* OS
+
+
+GPU Acceleration: Not Requested
+
+Job Name: file0
+Input File: dummy.dat
+
+  Core                Machine Name   Working Directory
+ -----------------------------------------------------
+     0             LAPTOP-3J16VI73   C:\Users\sathw\AppData\Local\Temp\WB_sathw_16676_2\_ProjectScratch\ScrA117
+     1             LAPTOP-3J16VI73   C:\Users\sathw\AppData\Local\Temp\WB_sathw_16676_2\_ProjectScratch\ScrA117
+     2             LAPTOP-3J16VI73   C:\Users\sathw\AppData\Local\Temp\WB_sathw_16676_2\_ProjectScratch\ScrA117
+     3             LAPTOP-3J16VI73   C:\Users\sathw\AppData\Local\Temp\WB_sathw_16676_2\_ProjectScratch\ScrA117
+ 
+Latency time from master to core     1 =    1.655 microseconds
+Latency time from master to core     2 =    2.635 microseconds
+Latency time from master to core     3 =    3.179 microseconds
+ 
+Communication speed from master to core     1 =  8998.98 MB/sec
+Communication speed from master to core     2 =  6352.13 MB/sec
+Communication speed from master to core     3 =  5894.58 MB/sec
+
+Total CPU time for main thread                    :        1.1 seconds
+Total CPU time summed for all threads             :        1.0 seconds
+
+Elapsed time spent obtaining a license            :        0.5 seconds
+Elapsed time spent pre-processing model (/PREP7)  :        0.0 seconds
+Elapsed time spent solution - preprocessing       :        0.1 seconds
+Elapsed time spent computing solution             :        0.3 seconds
+Elapsed time spent solution - postprocessing      :        0.0 seconds
+Elapsed time spent post-processing model (/POST1) :        0.0 seconds
+ 
+
+Sum of disk space used on all processes           :       18.1 MB
+
+Sum of memory used on all processes               :      195.0 MB
+Sum of memory allocated on all processes          :     2880.0 MB
+Physical memory available                         :         16 GB
+Total amount of I/O written to disk               :        0.0 GB
+Total amount of I/O read from disk                :        0.0 GB
+
++------------------ E N D   M A P D L   S T A T I S T I C S -------------------+
+
+
+ *-----------------------------------------------------------------------------*
+ |                                                                             |
+ |                               RUN COMPLETED                                 |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |  Ansys MAPDL 2025 R2         Build 25.2         UP20250519    WINDOWS x64   |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |  Database Requested(-db)     1024 MB     Scratch Memory Requested   1024 MB |
+ |  Max Database Used(Master)      4 MB     Max Scratch Used(Master)     47 MB |
+ |  Max Database Used(Workers)     1 MB     Max Scratch Used(Workers)    47 MB |
+ |  Sum Database Used(All)         7 MB     Sum Scratch Used(All)       188 MB |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |        CP Time      (sec) =          0.984       Time  =  16:06:30          |
+ |        Elapsed Time (sec) =         17.000       Date  =  06/05/2026        |
+ |                                                                             |
+ *-----------------------------------------------------------------------------*

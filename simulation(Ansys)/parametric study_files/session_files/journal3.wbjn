@@ -1,0 +1,16 @@
+# encoding: utf-8
+# 2026 R1
+SetScriptVersion(Version="26.1.174")
+system1 = GetSystem(Name="SYS")
+setup1 = system1.GetContainer(ComponentName="Setup")
+setup1.Edit()
+template1 = GetTemplate(TemplateName="Direct Optimization")
+system2 = template1.CreateSystem()
+optimization1 = system2.GetContainer(ComponentName="Optimization")
+optimizationModel1 = optimization1.GetModel()
+outputParameter1 = optimizationModel1.GetParameter(Name="P2")
+optimizationCriterion1 = outputParameter1.CreateOptimizationCriterion()
+optimizationCriterion1.ObjectiveType = "GT_MinimumPossible"
+optimizationComponent1 = system2.GetComponent(Name="Optimization")
+optimizationComponent1.Update(AllDependencies=True)
+Save(Overwrite=True)

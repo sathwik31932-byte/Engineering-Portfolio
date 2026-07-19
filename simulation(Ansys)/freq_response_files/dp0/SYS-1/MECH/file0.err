@@ -1,0 +1,18 @@
+/COM,ANSYS RELEASE 2025 R2           BUILD 25.2      UP20250519       10:03:47
+
+ *** WARNING ***                         CP =       0.375   TIME= 10:03:48
+ Element shape checking is currently inactive.  Issue SHPP,ON or         
+ SHPP,WARN to reactivate, if desired.                                    
+
+ *** WARNING ***                         CP =       2.047   TIME= 10:03:50
+ To avoid duplication when using the LVSCALE command, delete all loads   
+ unless already deleted.                                                 
+
+ *** WARNING ***                         CP =       2.078   TIME= 10:03:50
+ Element shape checking is currently inactive.  Issue SHPP,ON or         
+ SHPP,WARN to reactivate, if desired.                                    
+
+ *** WARNING ***                         CP =       2.312   TIME= 10:03:50
+ Element nodal forces were not requested (OUTRES,NLOAD) during the modal 
+ solution.  Any subsequent reaction force output (e.g.  PRRSOL) will     
+ therefore be of type STATIC only.                                       

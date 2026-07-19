@@ -1,0 +1,33 @@
+# encoding: utf-8
+# 2025 R2
+SetScriptVersion(Version="25.2.170")
+system1 = GetSystem(Name="SYS")
+model1 = system1.GetContainer(ComponentName="Model")
+model1.Edit()
+model1.Exit()
+designPoint1 = Parameters.GetDesignPoint(Name="1")
+designPoint2 = Parameters.GetDesignPoint(Name="2")
+designPoint3 = Parameters.GetDesignPoint(Name="3")
+designPoint4 = Parameters.GetDesignPoint(Name="4")
+designPoint5 = Parameters.GetDesignPoint(Name="5")
+backgroundSession1 = UpdateAllDesignPoints(DesignPoints=[designPoint1, designPoint2, designPoint3, designPoint4, designPoint5])
+template1 = GetTemplate(TemplateName="Direct Optimization")
+system2 = template1.CreateSystem()
+optimization1 = system2.GetContainer(ComponentName="Optimization")
+optimizationModel1 = optimization1.GetModel()
+inputParameter1 = optimizationModel1.GetParameter(Name="P1")
+optimizationCriterion1 = inputParameter1.CreateOptimizationCriterion()
+optimizationCriterion1.ObjectiveType = "GT_MinimumPossible"
+outputParameter1 = optimizationModel1.GetParameter(Name="P3")
+optimizationCriterion2 = outputParameter1.CreateOptimizationCriterion()
+optimizationCriterion2.ObjectiveType = "GT_MinimumPossible"
+outputParameter2 = optimizationModel1.GetParameter(Name="P2")
+optimizationCriterion3 = outputParameter2.CreateOptimizationCriterion()
+optimizationCriterion3.ObjectiveType = "GT_MinimumPossible"
+optimizationCriterion2.ConstraintType = "CT_LessThanTarget"
+optimizationCriterion3.ConstraintType = "CT_LessThanTarget"
+optimizationCriterion2.ConstraintFirstValue = 50
+optimizationCriterion3.ConstraintFirstValue = 4000000
+optimizationModel1.RunTimeIndex = "RTI_1"
+optimizationModel1.MethodSelection = "OMS_Manual"
+optimizationModel1.MethodName = "ANSYS_MOGA"

@@ -1,0 +1,99 @@
+# encoding: utf-8
+# 2025 R2
+SetScriptVersion(Version="25.2.170")
+template1 = GetTemplate(
+    TemplateName="Linear Buckling",
+    Solver="ANSYS")
+system1 = template1.CreateSystem()
+template2 = GetTemplate(
+    TemplateName="Explicit Dynamics",
+    Solver="AUTODYN")
+system2 = template2.CreateSystem(
+    Position="Right",
+    RelativeTo=system1)
+template3 = GetTemplate(
+    TemplateName="Harmonic Response",
+    Solver="ANSYS")
+system3 = template3.CreateSystem(
+    Position="Right",
+    RelativeTo=system2)
+template4 = GetTemplate(TemplateName="LSDYNA")
+system4 = template4.CreateSystem(
+    Position="Right",
+    RelativeTo=system3)
+template5 = GetTemplate(TemplateName="LSDYNAAcoustic")
+system5 = template5.CreateSystem(
+    Position="Right",
+    RelativeTo=system4)
+template6 = GetTemplate(TemplateName="RestartLSDYNA")
+system6 = template6.CreateSystem(
+    Position="Below",
+    RelativeTo=system1)
+template7 = GetTemplate(
+    TemplateName="Modal Acoustics",
+    Solver="ANSYS")
+system7 = template7.CreateSystem(
+    Position="Below",
+    RelativeTo=system2)
+template8 = GetTemplate(
+    TemplateName="Random Vibration",
+    Solver="ANSYS")
+system8 = template8.CreateSystem(
+    Position="Right",
+    RelativeTo=system7)
+template9 = GetTemplate(
+    TemplateName="Response Spectrum",
+    Solver="ANSYS")
+system9 = template9.CreateSystem(
+    Position="Right",
+    RelativeTo=system8)
+template10 = GetTemplate(
+    TemplateName="Static Acoustics",
+    Solver="ANSYS")
+system10 = template10.CreateSystem(
+    Position="Right",
+    RelativeTo=system9)
+template11 = GetTemplate(
+    TemplateName="Structural Optimization",
+    Solver="ANSYS")
+system11 = template11.CreateSystem(
+    Position="Right",
+    RelativeTo=system6)
+geometry1 = system1.GetContainer(ComponentName="Geometry")
+geometry1.SetFile(FilePath="C:/Users/sathw/Downloads/SOLIDWORKS/cantiliverdbeam.SLDPRT")
+modelComponent1 = system1.GetComponent(Name="Model")
+modelComponent1.Refresh()
+model1 = system1.GetContainer(ComponentName="Model")
+model1.Edit()
+model1.Exit()
+system11.Delete()
+system1.Delete()
+system2.Delete()
+system3.Delete()
+system4.Delete()
+system5.Delete()
+system7.Delete()
+system8.Delete()
+system9.Delete()
+system10.Delete()
+system6.Delete()
+template12 = GetTemplate(
+    TemplateName="Static Structural",
+    Solver="ANSYS")
+system12 = template12.CreateSystem()
+engineeringDataComponent1 = system12.GetComponent(Name="Engineering Data")
+geometryComponent1 = system12.GetComponent(Name="Geometry")
+modelComponent2 = system12.GetComponent(Name="Model")
+solutionComponent1 = system12.GetComponent(Name="Solution")
+componentTemplate1 = GetComponentTemplate(Name="SimulationSetupCellTemplate_StructuralBucklingANSYS")
+system13 = template1.CreateSystem(
+    ComponentsToShare=[engineeringDataComponent1, geometryComponent1, modelComponent2],
+    DataTransferFrom=[Set(FromComponent=solutionComponent1, TransferName=None, ToComponentTemplate=componentTemplate1)],
+    Position="Right",
+    RelativeTo=system12)
+geometry2 = system12.GetContainer(ComponentName="Geometry")
+geometry2.SetFile(FilePath="C:/Users/sathw/Downloads/SOLIDWORKS/cantiliverdbeam.SLDPRT")
+modelComponent2.Refresh()
+model2 = system12.GetContainer(ComponentName="Model")
+model2.Edit()
+Save(Overwrite=True)

@@ -1,0 +1,47 @@
+﻿# 
+# This file contains the parameter values of the Design Points successfully updated by Ansys Workbench.
+# Project name: wbnew
+# Creation date: 06/16/2026 18:51:13
+# 
+# 06/16/2026 18:51:13
+# The parameters defined in the project are:
+# ,P1 - Parameter 1 [mm],P2 - Equivalent Stress Maximum [Pa]
+# 
+# The following header line defines the name of the columns by reference to the parameters.
+Name,P1,P2
+DP 0,1000,2200298.7728419709
+DP 1,1500,3094607.065955468
+DP 2,500,1399224.0180814089
+DP 3,600,1540180.1593811279
+DP 4,700,1695027.1636246881
+DP 5,800,1858506.9486476958
+# 
+# A non parametric change occurred and invalidated design point results.
+# 06/17/2026 16:07:30
+# 
+# 
+# 06/17/2026 16:10:36
+# Parameters have been added and/or removed. The parameters now defined in the project are:
+# ,P1 - Parameter 1 [mm],P2 - Equivalent Stress Maximum [Pa],P3 - Geometry Mass [kg]
+# 
+# The following header line defines the name of the columns by reference to the parameters.
+Name,P1,P2,P3
+DP 1,1500,3094607.065955468,55.342500000152086
+DP 2,500,1399224.0180814089,18.447499999847778
+DP 3,600,1540180.1593811279,22.136999999878217
+DP 4,700,1695027.1636246881,25.826499999908627
+DP 5,800,1858506.9486476958,29.51599999993914
+# 
+# 07/19/2026 10:57:09
+# Parameters have been added and/or removed. The parameters now defined in the project are:
+# ,P1 - Parameter 1 [mm],P2 - Equivalent Stress Maximum [Pa]
+# 
+# The following header line defines the name of the columns by reference to the parameters.
+Name,P1,P2
+DP 6,1080,2340364.4347785669
+DP 7,920,2061994.5321731076
+DP 8,1040,2270640.6501233694
+DP 9,960,2130379.7521852441
+DP 6,900,2027492.9949060869
+DP 6,934.30503836609421,2086017.6792260932
+DP 7,970.184183556214,2148643.0397439161

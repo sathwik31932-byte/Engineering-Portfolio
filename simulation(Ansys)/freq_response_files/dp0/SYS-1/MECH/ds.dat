@@ -1,0 +1,226 @@
+/batch
+/config,noeldb,1     ! force off writing results to database
+*get,_wallstrt,active,,time,wall
+! ANSYS input file written by Workbench version 2025 R2
+/com,*********** Resuming The ANSYS db File from Modal Solution ***********
+resume,file,db
+*DIM,_wb_ProjectScratch_dir_Harmonic,string,248
+_wb_ProjectScratch_dir_Harmonic(1) = 'C:\Users\sathw\AppData\Local\Temp\WB_sathw_7780_2\_ProjectScratch\Scr9B7B\'
+*DIM,_wb_SolverFiles_dir_Harmonic,string,248
+_wb_SolverFiles_dir_Harmonic(1) = 'C:\Users\sathw\AppData\Local\Temp\WB_sathw_7780_2\wbnew_files\dp0\SYS-1\MECH\'
+*DIM,_wb_userfiles_dir_Harmonic,string,248
+_wb_userfiles_dir_Harmonic(1) = 'C:\Users\sathw\AppData\Local\Temp\WB_sathw_7780_2\wbnew_files\user_files\'
+/title,wbnew--Harmonic Response (C5)
+! ****** Begin Custom Load Command Snippet ******
+/COM, ACT Extensions:
+/COM,     Cosmon AI, 2.0
+/COM,     79d0095b-e138-4841-a13a-de12238c83f5, wbex
+/COM,/COM,     LSDYNA, 2025.2
+/COM,     5f463412-bd3e-484b-87e7-cbc0a665e474, wbex
+/COM,/COM,     ANSYSMotion, 2025.2
+/COM,     20180725-3f81-49eb-9f31-41364844c769, wbex
+/COM,
+! ****** End   Custom Load Command Snippet ******
+/nopr
+/prep7
+/com,*********** Defining Loadings ***********
+/com,*********** Define Force Without Surface Effect Elements "Force" ***********
+local,12,0,0.,0.,0.,0.,0.,0.
+csys,0
+CMBLOCK,_CM70_1 ,ELEM,       47
+(8i10)
+       204       456       463       487       493      1805      1850      2367
+      2387      3429     -3431      3484     -3486      4082     -4084      4510
+     -4512      4642     -4644      4661     -4663      4949     -4951      5178
+      5179      5433     -5435      8029     -8031      8057     -8059      8113
+     -8115      8145     -8147      8177     -8179      8209     -8211      8225
+     -8227      8249     -8251      8589     -8591      8605     -8607
+CMBLOCK,_CM70_2 ,ELEM,       58
+(8i10)
+      2105      2106      2368      2369      2381      2382      3064      3069
+      3113      3343      3346      4058      4061      4502      4505      4575
+      4577      4578      4589      4592      4738      4741      4770      4831
+      4859      4862      4965      4968      5063      5066      5073      5417
+      5420      8023      8044      8051      8075      8083      8088      8123
+      8128      8131      8136      8139      8153      8156      8157      8203
+      8208      8219      8224      8259      8264      8599      8604      8767
+      8773      8776
+CMBLOCK,_CM70_3 ,ELEM,       30
+(8i10)
+      3347      3435      3490      4062      4088      4506      4516      4648
+      4667      4742      4773      4834      4863      4955      4969      5067
+      5076      5421      5439      8064      8120      8152      8184      8216
+      8232      8256      8612      8770      8777      8785
+CMBLOCK,_CM70_4 ,ELEM,       55
+(8i10)
+      3062      3065      3114      3121      3344      4059      4503      4576
+      4588      4590      4739      4768      4771      4829      4832      4860
+      4966      5064      5071      5074      5418      8021      8024      8026
+      8035      8045      8046      8049      8052      8054      8073      8076
+      8078      8081      8084      8121      8124      8129      8132      8137
+      8140      8142      8154      8201      8204      8217      8220      8257
+      8260      8595      8597      8600      8765      8768      8774
+
+*DIM,_loadvari70x,TABLE,1,1,1,FREQ, , , 0
+! Frequency values
+*TAXIS,_loadvari70x(1),1,1.
+! Load values
+_loadvari70x(1,1,1) = 39999999.999988
+
+
+
+*DIM,_loadvari70xi,TABLE,1,1,1,FREQ, , , 0
+! Frequency values
+*TAXIS,_loadvari70xi(1),1,1.
+! Load values
+_loadvari70xi(1,1,1) = 0.
+
+
+
+*DIM,_loadvari70y,TABLE,1,1,1,FREQ, , , 0
+! Frequency values
+*TAXIS,_loadvari70y(1),1,1.
+! Load values
+_loadvari70y(1,1,1) = 0.
+
+
+
+*DIM,_loadvari70yi,TABLE,1,1,1,FREQ, , , 0
+! Frequency values
+*TAXIS,_loadvari70yi(1),1,1.
+! Load values
+_loadvari70yi(1,1,1) = 0.
+
+
+
+*DIM,_loadvari70z,TABLE,1,1,1,FREQ, , , 0
+! Frequency values
+*TAXIS,_loadvari70z(1),1,1.
+! Load values
+_loadvari70z(1,1,1) = 0.
+
+
+
+*DIM,_loadvari70zi,TABLE,1,1,1,FREQ, , , 0
+! Frequency values
+*TAXIS,_loadvari70zi(1),1,1.
+! Load values
+_loadvari70zi(1,1,1) = 0.
+
+
+fini
+/com,*********** Performing Modal Re-start ***********
+/gopr
+/solu
+antype,modal,restart    ! restarting the modal analysis
+modcontrol,on,,,    ! 
+thexpand,off     ! ignore thermal strains
+mxpand,,,,yes,,yes, ! expand requested results and write them to file.mode
+outres,erase
+outres,all,none
+outres,nsol,all
+outres,eangl,all
+outres,veng,all
+outres,strs,all,
+outres,epel,all,
+outres,rsol,all
+outres,cont,all,
+fdele,all,all
+sfdele,all,all
+sfedele,all,all,all
+sfco,none         ! resets the sfcontrol
+acel,0,0,0                 ! zero out the acceleration
+/com,*********** Setting and Solving Each Load Step ***********
+sfco,1,0,12,,,,,1
+sfe,_CM70_1,1,pres,1,1
+sfe,_CM70_2,2,pres,1,1
+sfe,_CM70_3,3,pres,1,1
+sfe,_CM70_4,4,pres,1,1
+nsel,all
+esel,all
+solve
+/com,**********************
+/com *************** Write FE CONNECTORS ********* 
+CEWRITE,file,ce,,INTE
+fini
+/com,*********** Performing MSUP Harmonic Solve ***********
+/solu
+antype,harm
+hropt,msup
+thexpand,off     ! ignore thermal strains
+hrout,off
+kbc,1
+harfrq,1575.9,13135
+nsub,10
+fdele,all,all
+sfdele,all,all
+sfedele,all,all,all
+acel,0,0,0                 ! zero out the acceleration
+lvscale,0,1
+/com,*********** Scaling Each Load Step for MSUP Solve ***********
+lvscale,%_loadvari70x%,1
+! *********** WB SOLVE COMMAND ***********
+! check interactive state
+*get,ANSINTER_,active,,int
+*if,ANSINTER_,ne,0,then
+/eof
+*endif
+solve
+
+fini
+*get,_wallasol,active,,time,wall
+/nopr
+*get,_numnode,node,0,count
+*get,_numelem,elem,0,count
+*get, _MAXELEMNUM, elem, 0, NUM, MAX
+*get, _MAXNODENUM, node, 0, NUM, MAX,,,INTERNAL
+*get, _MAXELEMTYPE, etyp, 0, NUM, MAX
+*get, _MAXREALCONST, rcon, 0, NUM, MAX
+*get,_NSOLTHREADS,active,0,ntfs
+*get,_NSOLPROCESSES,active,0,npfs
+/gopr
+! ------- MSUP EXPANSION PASS -------
+/solu
+expass,on
+hrexp,all
+outres,erase
+outres,all,none
+outres,nsol,all
+outres,eangl,all
+outres,veng,all
+outres,strs,all,
+outres,epel,all,
+outres,rsol,all
+outres,cont,all,
+numexp,all,,,yes        ! expand results at all freq. and calculate requested result items
+! *********** WB SOLVE COMMAND ***********
+! check interactive state
+*get,ANSINTER_,active,,int
+*if,ANSINTER_,ne,0,then
+/eof
+*endif
+solve
+fini
+/post1
+xmlo,ENCODING,ISO-8859-1
+xmlo,parm
+/xml,parm,xml
+fini
+/gopr
+*get,_walldone,active,,time,wall
+_preptime=(_wallbsol-_wallstrt)*3600
+_solvtime=(_wallasol-_wallbsol)*3600
+_posttime=(_walldone-_wallasol)*3600
+_totaltim=(_walldone-_wallstrt)*3600
+*get,_dlbratio,active,0,solu,dlbr
+*get,_combtime,active,0,solu,comb
+*get,_ssmode,active,0,solu,ssmm
+*get,_ndofs,active,0,solu,ndof
+/fclean				!clean distributed files
+/com,--- Total number of nodes = %_numnode%
+/com,--- Total number of elements = %_numelem%
+/com,--- Element load balance ratio = %_dlbratio%
+/com,--- Time to combine distributed files = %_combtime%
+/com,--- Sparse memory mode = %_ssmode%
+/com,--- Number of DOF = %_ndofs%
+/wb,file,end               ! done with WB generated input

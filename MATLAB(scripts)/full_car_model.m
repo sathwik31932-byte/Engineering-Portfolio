@@ -156,7 +156,18 @@ for i = 1:length(t)
 end
 
 %% Run Simulation
-[y, t_out, x] = lsim(sys, u, t);
+% Define initial conditions (all states start at 0)
+x0 = zeros(14, 1);
+
+% Define the ODE function using an anonymous function.
+% We use interp1 to find the input value at time t_sim.
+ode_fun = @(t_sim, x) A * x + B * interp1(t, u, t_sim, 'linear', 'extrap')';
+
+% Solve using ode45
+[t_out, x] = ode45(ode_fun, t, x0);
+
+% The output 'y' matches the states 'x' since C_sys is the identity matrix
+y = x;
 
 %% Plotting the Response
 figure('Name', 'Sprung Mass Response', 'NumberTitle', 'off', 'Position', [100 100 800 600]);
